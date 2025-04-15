@@ -5,7 +5,7 @@ This document is for a semi-technical person to run and maintain the application
 ## Download the executable
 
 - Go to the latest release:  
-  [https://github.com/russ-mccuen/CS690-FinalProject/releases](https://github.com/russ-mccuen/CS690-FinalProject/releases)
+  [https://github.com/russ-mccuen/CS690-FinalProject--/releases](https://github.com/russ-mccuen/CS690-FinalProject/releases)
 - Download the executable called `TaskTracker.zip`
 - Unzip it to a local directory
 
