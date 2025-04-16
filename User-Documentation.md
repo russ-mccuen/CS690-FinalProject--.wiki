@@ -1,10 +1,12 @@
-This document explains how to run and use the TaskTracker v1.0.0 application.
+# User Guide – TaskTracker v2.0.0
+
+This document explains how to run and use the TaskTracker v2.0.0 application.
 
 ---
 
 ## Run the Application
 
-- You can follow the steps in the [deployment document](./Deployment-Document) to run it on your local machine.
+Follow the steps in the [deployment document](https://github.com/russ-mccuen/CS690-FinalProject--/wiki/Deployment-Document) to install .NET, download the published release, and run the program on your local machine.
 
 ---
 
@@ -12,53 +14,155 @@ This document explains how to run and use the TaskTracker v1.0.0 application.
 
 ### Main Menu
 
-When the application starts, you will see a main menu with options.
+When the application starts, you'll see the following menu:
 
-<img width="234" alt="Screenshot 2025-04-06 at 15 55 59" src="https://github.com/user-attachments/assets/f6491b97-3d11-4e06-8d16-622f6dbaeeea" />
+```
+Task Manager v2.0.0
+
+1. View today's tasks
+2. Add new task
+3. Complete task
+4. View completed tasks
+5. Create invoice
+6. View unpaid invoices
+7. Record a payment
+8. View all tasks sorted by due date
+9. Exit
+```
+
+![image](https://github.com/user-attachments/assets/d1708392-9cd9-4112-970e-05ad49e956fa)
 
 ---
 
 ### 1. View Today’s Tasks
 
-- Select this option to display a list of tasks due today.
-- Only tasks that are **not completed** and have a due date equal to today’s date will be shown.
+- Displays a list of tasks due **today**.
+- Only tasks that are **not completed** and have today’s date as the due date are shown.
 
-<img width="516" alt="Screenshot 2025-04-06 at 15 56 48" src="https://github.com/user-attachments/assets/daee3f36-48e6-4d01-a54f-a2740efc07cc" />
+![image](https://github.com/user-attachments/assets/77ac324c-38bd-4eff-b9ba-dd5f9b492be7)
 
 ---
 
 ### 2. Add New Task
 
-- You’ll be prompted to enter a **task title**.
-- Then, you’ll be prompted to enter a **due date** in the format `yyyy-mm-dd`.
-- The task will be saved to your local JSON file.
+- You will be prompted to enter the following information:
+  - **Task title**
+  - **Due date** in the format `yyyy-mm-dd`
+  - **Task description**
+  - **Task priority** (e.g., High, Medium, Low)
+  - **Client name**
 
-<img width="399" alt="Screenshot 2025-04-06 at 15 57 50" src="https://github.com/user-attachments/assets/ede705c0-58d4-4319-aca7-634e5bcf1808" />
+- After entering the required information, the task will be saved to `tasks.json`, and you'll be returned to the main menu.
+
+![image](https://github.com/user-attachments/assets/f0ede452-0857-4131-a852-116eb215ed7f)
 
 ---
 
 ### 3. Complete a Task
 
-- Displays a numbered list of **incomplete** tasks.
-- Select the number corresponding to the task you want to mark as complete.
-- The task will be updated and excluded from the “today’s tasks” list.
+- Displays a numbered list of all **incomplete tasks**, including:
+  - Title
+  - Due date
+  - Description
+  - Priority
+  - Client name
 
-<img width="520" alt="Screenshot 2025-04-06 at 15 58 44" src="https://github.com/user-attachments/assets/33620f0e-ca62-41eb-9dcd-67362de7f72f" />
+- Enter the number corresponding to the task you wish to mark as complete.
+- The task will be marked as completed and moved to the completed task list (`history`).
+
+![image](https://github.com/user-attachments/assets/cd8ea95b-99b5-48de-9d96-4890f37b128a)
 
 ---
 
-### 4. Exit
+### 4. View Completed Tasks
 
-- Selecting this option saves all tasks to `tasks.json` and exits the program cleanly.
+- Displays all tasks that have been marked as completed.
+- For each task, the following information is shown:
+  - Title
+  - Completion date
+  - Description
+  - Priority
+  - Client name
 
-<img width="232" alt="Screenshot 2025-04-06 at 15 58 59" src="https://github.com/user-attachments/assets/b91690c3-b7d0-4833-9b50-89ba43fbcff3" />
+- These tasks are stored separately from active tasks in the completed task history.
+
+![image](https://github.com/user-attachments/assets/4543df37-a2b3-4a6e-9b60-5f2d8f098d29)
+
+---
+
+### 5. Create Invoice
+
+- You will be prompted to enter:
+  - **Client name**
+  - **Amount due** (as a decimal value)
+  - **Due date** in the format `yyyy-mm-dd`
+
+- After entering the required information, an invoice will be created and saved to `invoices.json` with a status of `Unpaid`.
+
+![image](https://github.com/user-attachments/assets/f5804996-f402-424f-900d-b27906714e81)
+
+---
+### 6. View Unpaid Invoices
+
+- Displays all invoices with a status of `Pending` (i.e., not yet paid).
+- For each invoice, the following information is shown:
+  - Invoice ID
+  - Client name
+  - Amount due
+  - Due date
+  - Status
+
+- This view helps track which clients still owe payment.
+
+![image](https://github.com/user-attachments/assets/255860dd-ba3b-463d-b1bc-e1b355709f3c)
+
+---
+### 7. Record a Payment
+
+- Prompts you to enter the **Invoice ID** of the unpaid invoice.
+- Once the invoice is found, you'll be asked to provide:
+  - **Payment amount**
+  - **Payment method** (e.g., Credit Card, PayPal, etc.)
+
+- The payment is recorded, and the invoice status is updated accordingly.
+
+![image](https://github.com/user-attachments/assets/ed2a6aa3-4628-46a6-8bbb-a44c88c234ae)
+
+---
+
+### 8. View All Tasks Sorted by Due Date
+
+- Displays a list of all **pending (incomplete)** tasks sorted from earliest to latest due date.
+- Each task includes:
+  - Title
+  - Due date
+  - Description
+  - Priority
+  - Client name
+- Tasks that are past due will be marked as **OVERDUE** in red.
+
+#### Example: No pending tasks
+![716dbb21-0c3b-43ff-b9df-207414ed32cc](https://github.com/user-attachments/assets/0b90dcee-659b-4cc4-a343-438649b8a9da)
+
+#### Example: Multiple sorted tasks with overdue notice
+![a9bc84db-73b8-4136-9697-c1e35f8c3647](https://github.com/user-attachments/assets/90747b87-3c42-44aa-b97f-4be4521bdc8e)
+
+---
+
+### 9. Exit
+
+- Saves all data to `tasks.json`, `invoices.json`, and `payments.json`
+- Exits the application safely.
 
 ---
 
 ## Notes
 
-- The application saves all task data in a file named `tasks.json` in the project directory.
-- Tasks are persisted between runs of the program.
-- Only tasks with valid title and due date are accepted.
+- All data is saved locally in the folder:
+  - `tasks.json`
+  - `invoices.json`
+  - `payments.json`
+- All data is automatically saved and will be available the next time you run the application.
+- Be sure to use correct date formats when entering due dates or payment info.
 
 ---
