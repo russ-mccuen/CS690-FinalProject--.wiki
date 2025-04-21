@@ -17,7 +17,7 @@ Follow the steps in the [deployment document](https://github.com/russ-mccuen/CS6
 When the application starts, you'll see the following menu:
 
 ```
-Task Manager v2.0.0
+Task Manager v3.0.0
 
 1. View today's tasks
 2. Add new task
