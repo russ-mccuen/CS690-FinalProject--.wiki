@@ -52,7 +52,7 @@
 You’ll be greeted with this menu:
 
 ```
-Task Manager v2.0.0
+Task Manager v3.0.0
 
 1. View today's tasks
 2. Add new task
