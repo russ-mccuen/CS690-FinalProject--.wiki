@@ -1,4 +1,4 @@
-## Deployment Guide – TaskTracker v2.0.0
+## Deployment Guide – TaskTracker v3.0.0
 
 > This guide walks you through running the TaskTracker command-line app from a published release — no need to clone or download the repository.
 
