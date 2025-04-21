@@ -1,6 +1,6 @@
 # User Guide
 
-This document explains how to run and use the TaskTracker v2.0.0 application.
+This document explains how to run and use the TaskTracker v3.0.0 application.
 
 ---
 
