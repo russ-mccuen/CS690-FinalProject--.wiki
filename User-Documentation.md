@@ -30,7 +30,7 @@ Task Manager v3.0.0
 9. Exit
 ```
 
-![image](https://github.com/user-attachments/assets/d1708392-9cd9-4112-970e-05ad49e956fa)
+![image](https://github.com/user-attachments/assets/cb3d12ee-9b79-4075-bd06-2f6f0b50f251)
 
 ---
 
