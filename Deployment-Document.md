@@ -10,7 +10,7 @@
    [https://github.com/russ-mccuen/CS690-FinalProject--/releases](https://github.com/russ-mccuen/CS690-FinalProject--/releases)
 
 2. Download the file:  
-   `TaskTrackerProject.zip`
+   `TaskTrackerProject-v3.zip`
 
 3. Unzip the folder to a location such as your Desktop or Downloads.
 
